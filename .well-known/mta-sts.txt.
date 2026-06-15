@@ -1,1 +1,4 @@
-
+version: STSv1
+mode: testing
+mx: malamakaifederal.mail.protection.office365.us
+max_age: 604800
